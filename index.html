@@ -3,46 +3,124 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu Espaço Velvet</title>
+    <title>Netflix Hub - Premium</title>
     <style>
         body {
-            background-color: #0d0d0d;
-            color: #ffffff;
-            font-family: sans-serif;
+            background-color: #141414;
+            color: white;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            padding: 20px 5%;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.7) 10%, rgba(0,0,0,0));
+            position: fixed;
+            width: 100%;
+            z-index: 10;
+        }
+        .logo {
+            color: #E50914;
+            font-size: 30px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        .hero {
+            height: 60vh;
+            background: linear-gradient(to top, #141414, transparent), url('https://source.unsplash.com/random/1600x900/?movie');
+            background-size: cover;
             display: flex;
             flex-direction: column;
-            align-items: center;
             justify-content: center;
-            height: 100vh;
-            margin: 0;
-            text-align: center;
+            padding-left: 5%;
         }
-        .container {
-            border: 2px solid #800080;
-            padding: 30px;
-            border-radius: 20px;
-            background: #1a1a1a;
-            width: 80%;
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+        .hero p { font-size: 1.2rem; max-width: 500px; }
+        
+        .main-container { padding: 20px 5%; }
+        h2 { font-size: 20px; margin-bottom: 15px; }
+
+        .movie-row {
+            display: flex;
+            overflow-x: auto;
+            gap: 10px;
+            padding-bottom: 20px;
         }
-        h1 { color: #d4af37; margin-bottom: 10px; }
-        .btn {
-            background: linear-gradient(45deg, #800080, #ff00ff);
+        .movie-card {
+            min-width: 200px;
+            height: 300px;
+            background: #2f2f2f;
+            border-radius: 4px;
+            position: relative;
+            cursor: pointer;
+            transition: transform 0.3s;
+            background-size: cover;
+            background-position: center;
+        }
+        .movie-card:hover { transform: scale(1.05); }
+        
+        /* Botão estilizado */
+        .btn-pay {
+            display: block;
+            margin: 20px 0;
+            background-color: #E50914;
             color: white;
-            padding: 15px 30px;
+            padding: 12px 25px;
             text-decoration: none;
-            border-radius: 50px;
+            border-radius: 4px;
             font-weight: bold;
-            display: inline-block;
-            margin-top: 20px;
+            text-align: center;
+            transition: 0.3s;
+        }
+        .btn-pay:hover { background-color: #b20710; }
+
+        .footer { text-align: center; padding: 40px; color: #808080; font-size: 13px; }
+        
+        /* Estilo para links de pagamento em cada card */
+        .card-link {
+            text-decoration: none;
+            color: inherit;
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>BEM-VINDO</h1>
-        <p>Este é o meu novo site hospedado no Render.</p>
-        <a href="#" class="btn">MEU CONTATO</a>
+
+<header>
+    <div class="logo">NETLIX HUB</div>
+</header>
+
+<section class="hero">
+    <h1>Assine o Premium</h1>
+    <p>Tenha acesso total a todo o conteúdo exclusivo pelo nosso bot do Telegram.</p>
+    <a href="http://t.me/Rafael34bot" style="width: 150px;" class="btn-pay">ASSINAR AGORA</a>
+</section>
+
+<div class="main-container">
+    <h2>Catálogo Exclusivo</h2>
+    <div class="movie-row">
+        <a href="http://t.me/Rafael34bot" class="card-link">
+            <div class="movie-card" style="background-image: url('https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?q=80&w=2070&auto=format&fit=crop');"></div>
+            <p style="text-align: center; font-size: 14px;">Acessar Conteúdo 1</p>
+        </a>
+        <a href="http://t.me/Rafael34bot" class="card-link">
+            <div class="movie-card" style="background-image: url('https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=1925&auto=format&fit=crop');"></div>
+            <p style="text-align: center; font-size: 14px;">Acessar Conteúdo 2</p>
+        </a>
+        <a href="http://t.me/Rafael34bot" class="card-link">
+            <div class="movie-card" style="background-image: url('https://images.unsplash.com/photo-1542204172-3c1f4448557b?q=80&w=1935&auto=format&fit=crop');"></div>
+            <p style="text-align: center; font-size: 14px;">Acessar Conteúdo 3</p>
+        </a>
     </div>
+
+    <center>
+        <a href="http://t.me/Rafael34bot" class="btn-pay">COMPRAR ACESSO COMPLETO</a>
+    </center>
+</div>
+
+<div class="footer">
+    © 2026 Netlix Hub - Todos os direitos reservados.
+</div>
+
 </body>
-  </html>
-  
+                </html>
+                
